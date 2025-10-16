@@ -68,6 +68,3 @@ dart run generate_mock_data.dart --count 20
 - ปรับธีม/สีหลักได้ที่ `lib/main.dart`
 - เปลี่ยนปลายทาง PocketBase ได้ที่ `lib/constants.dart`
 - เพิ่มฟิลด์ข้อมูลเพิ่มเติมให้โมเดลได้ที่ `lib/models/food_model.dart` และอัปเดต UI ตามไฟล์หน้าต่างๆ
-
-## ใบอนุญาต
-โปรเจกต์เพื่อการศึกษา/สาธิตการทำงานของ Flutter + PocketBase ผู้ใช้สามารถปรับแก้ให้เหมาะกับงานของตนได้ตามต้องการ
